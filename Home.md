@@ -10,5 +10,5 @@ Expected Working Environment: This module should support for android API Level >
 
 Index:
 
-[Project build structure](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Android-project-build-structure)
+* [Project build structure](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Android-project-build-structure)
  
