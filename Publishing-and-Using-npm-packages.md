@@ -27,4 +27,4 @@ refer [package.json](https://github.com/appium/appium-uiautomator2-server/blob/m
 * Android project will build while installing the npm modules 
 * In Windows OS, built apks will be copied from [windowsBuildDir](https://github.com/appium/appium-uiautomator2-server/blob/master/package.json#L6) parameter path to current repo. 
 
-Note: refer [build-directory](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Android-project-build-structure#build-directory) section to know more about why we are performing copyServerApks
+Note: refer [build-directory](https://github.com/appium/appium-uiautomator2-server/wiki/Android-project-build-structure#build-directory) section to know more about why we are performing copyServerApks
