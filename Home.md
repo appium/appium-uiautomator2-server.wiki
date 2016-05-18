@@ -11,6 +11,18 @@ This module is targeted to re implement [appium-android-bootstrap](https://githu
 
 [[/images/uiautomator2_server_flow_diagram.PNG]]
 
+How It works ?
+
+Client passes the desired capabilities to the appium node server to start new session.Based on the automationName in the capabilities, appium redirects to the corresponding driver module.
+
+If the AutomationName is "uiautomator2" then appium redirects to the appium-uiautomator2-driver.
+
+Driver Module : Creates the session , push the uiautomtor2 serve apk to the device using adb and starts the server(Netty) on the device and initiates a session
+
+Server :
+
+
+
 Index:
 
 * [Project build structure](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Android-project-build-structure)
