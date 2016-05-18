@@ -55,7 +55,8 @@ e2eTest flavor contains tests for handlers and can be invoked by using either fo
     adb shell am instrument -w io.appium.uiautomator2.e2etest.test/android.support.test.runner.AndroidJUnitRunner
 ````
 
-1. `gradle clean connectedE2ETestDebugAndroidTest`
+
+2. `gradle clean connectedE2ETestDebugAndroidTest`
 
    the above command takes care about installing both the built apks and also installs AUT.
 
