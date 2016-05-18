@@ -46,7 +46,7 @@ adb shell am instrument -w io.appium.uiautomator2.server.test/android.support.te
 
 **Building e2eTest flavor:**
 
-`gradle clean assembleE2ETestDebug aassembleE2ETestDebugAndroidTest`
+`gradle clean assembleE2ETestDebug assembleE2ETestDebugAndroidTest`
 
 e2eTest flavor contains tests for handlers and can be invoked by using either following ways
 
