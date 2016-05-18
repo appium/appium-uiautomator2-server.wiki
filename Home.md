@@ -12,4 +12,5 @@ This module is targeted to re implement [appium-android-bootstrap](https://githu
 Index:
 
 * [Project build structure](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Android-project-build-structure)
+[Current Issues](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Existing-Issues)
  
