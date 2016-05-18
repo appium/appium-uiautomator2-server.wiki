@@ -13,15 +13,13 @@ This module is targeted to re implement [appium-android-bootstrap](https://githu
 
 ### How It works ?
 
-When Client request to create new session, passes the desired capabilities to the appium node server. Based on the `automationName` property in the capabilities, appium decides to redirect the corresponding driver module (by default appium passes to appium-android-bootstrap on the obscene of `automationName`)
+When client request to create a new session, client passes desired capabilities to the appium node server. Based on the `automationName` property in the desired  capabilities, appium redirects to the corresponding driver module (by default appium passes to appium-android-driver on the absence of `automationName`)
 
-If the `automationName` is `uiautomator2` then appium redirects to appium-uiautomator2-driver to create the session.
+If the `automationName` is `uiautomator2` then appium redirects to appium-uiautomator2-driver to create the new session.
 
-UIAutomator2 Driver Module: Creates the session , push the uiautomtor2 serve apk to the device using adb and starts the server(Netty) on the device and initiates a session.
+**UIAutomator2 Driver Module:** Creates the session , installs the uiautomtor2 server apks(generated from UIAutomator2 server module) on the device, starts the server(Netty) and initiates a netty server session.
 
-Server :
-
-
+**UIAutomator2 Server Module:** Once server session initiated by driver module, server continues to listen for requests and responds accordingly until DELETE SESSION gets invoked.
 
 Index:
 
