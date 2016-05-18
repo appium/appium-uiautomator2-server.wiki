@@ -7,7 +7,7 @@ A netty server that runs on the device listening for commands and executes using
 This module is targeted to re implement [appium-android-bootstrap](https://github.com/appium/appium-android-bootstrap)'s bootstrap module using Google's [UIAutomator V2](https://developer.android.com/reference/android/support/test/uiautomator/package-summary.html) API.
 
 
-**Expected Working Environment:** This module should support for android API Level >= 19, though we have a [issue](https://github.com/appium/appium-uiautomator2-driver/issues/22) to run on API Level 19.
+**Prerequisites:** This module should support for Android 4.3 (API level 18) or higher, though we have a [issue](https://github.com/appium/appium-uiautomator2-driver/issues/22) to run on API Level 19.
 
 [[/images/uiautomator2_server_flow_diagram.PNG]]
 
@@ -26,7 +26,7 @@ If the `automationName` is `uiautomator2` then appium redirects to appium-uiauto
 Index for other sections:
 
 * [Project build structure](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Android-project-build-structure)
-* [Current Issues](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Existing-Issues)
+* [Current Issues](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Current-Issues)
 * [Publishing and Using npm packages](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Publishing-and-Using-npm-packages)
 * [Current Status and Next Steps](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Current-Status-and-Next-Steps)
  
