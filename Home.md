@@ -17,9 +17,9 @@ When client request to create a new session, client passes desired capabilities 
 
 If the `automationName` is `uiautomator2` then appium redirects to appium-uiautomator2-driver to create the new session.
 
-**UIAutomator2 Driver Module:** Creates the session , installs the uiautomtor2 server apks(generated from UIAutomator2 server module) on the device, starts the server(Netty) and initiates a netty server session.
+**UIAutomator2 Driver Module:** Creates the session , installs the uiautomtor2 server apks(from UIAutomator2 server module) on the device, starts the server(Netty) and initiates a Netty server session.
 
-**UIAutomator2 Server Module:** Once server session initiated by driver module, server continues to listen for requests and responds accordingly until DELETE SESSION gets invoked.
+**UIAutomator2 Server Module:** Once Netty server session initiated by driver module, server continues to listen on device for requests and responds accordingly until DELETE SESSION gets invoked.
 
 Index:
 
