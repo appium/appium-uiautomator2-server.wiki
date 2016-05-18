@@ -16,4 +16,5 @@ Index:
 * [Project build structure](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Android-project-build-structure)
 * [Current Issues](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Existing-Issues)
 * [Publishing and Using npm packages](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Publishing-and-Using-npm-packages)
+* [https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Current-Status-and-Next-Steps](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Current-Status-and-Next-Steps)
  
