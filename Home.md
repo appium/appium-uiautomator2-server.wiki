@@ -25,8 +25,8 @@ If the `automationName` is `uiautomator2` then appium redirects to appium-uiauto
 
 Index for other sections:
 
-* [Project build structure](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Android-project-build-structure)
-* [Current Issues](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Current-Issues)
-* [Publishing and Using npm packages](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Publishing-and-Using-npm-packages)
-* [Current Status and Next Steps](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Current-Status-and-Next-Steps)
+* [Project build structure](https://github.com/appium/appium-uiautomator2-server/wiki/Android-project-build-structure)
+* [Current Issues](https://github.com/appium/appium-uiautomator2-server/wiki/Current-Issues)
+* [Publishing and Using npm packages](https://github.com/appium/appium-uiautomator2-server/wiki/Publishing-and-Using-npm-packages)
+* [Current Status and Next Steps](https://github.com/appium/appium-uiautomator2-server/wiki/Current-Status-and-Next-Steps)
  
