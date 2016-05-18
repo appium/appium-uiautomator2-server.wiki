@@ -1,7 +1,7 @@
 ### Project structure:
 Project built using Gradle and contains two flavors namely **e2eTest** and **server**. refer [Gradle Build Variants](http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Build-Variants) for more info on build variants and flavors.
 
-    
+````    
     productFlavors {
             e2eTest {
                 applicationId 'io.appium.uiautomator2.e2etest'
@@ -10,7 +10,7 @@ Project built using Gradle and contains two flavors namely **e2eTest** and **ser
                 applicationId 'io.appium.uiautomator2.server'
             }
         }
-
+````
 
 
 Flavor **e2eTest** contains all tests against to implemented handlers.
@@ -21,6 +21,8 @@ Handlers implementation will be available in base implementation(main repo).
 
 
 Refer [this](https://github.com/appium/appium-uiautomator2-server/tree/master/app/src) repo structure for more info.
+
+***
 
 ### Building the Flavors:
 
@@ -36,11 +38,11 @@ app-server-debug will contains base implementation and app-server-debug-androidT
 
 **Starting server:**
 install both apks to the device and execute the instrumentation tests.
+````
+adb shell am instrument -w io.appium.uiautomator2.server.test/android.support.test.runner.AndroidJUnitRunner
+````
 
-`adb shell am instrument -w io.appium.uiautomator2.server.test/android.support.test.runner.AndroidJUnitRunner`
 
-
-***
 
 **Building e2eTest flavor:**
 
@@ -49,16 +51,18 @@ install both apks to the device and execute the instrumentation tests.
 e2eTest flavor contains tests for handlers and can be invoked by using either following ways
 
 1. install both apks to the device/emulator and execute the instrumentation tests.
-
-    `adb shell am instrument -w io.appium.uiautomator2.e2etest.test/android.support.test.runner.AndroidJUnitRunner`
-
+````
+    adb shell am instrument -w io.appium.uiautomator2.e2etest.test/android.support.test.runner.AndroidJUnitRunner
+````
 
 1. `gradle clean connectedE2ETestDebugAndroidTest`
 
    the above command takes care about installing both the built apks and also installs AUT.
 
   
-**Build Directory:**
+***
+
+### Build Directory:
 
 Gradle project will be built based on `buildDir` property and by default it will build repository in **./app/build**, but in Windows operating systems gradle can't build the project if the 'buildDir' path of contains more then 240 characters. refer https://code.google.com/p/android/issues/detail?id=187430
 
