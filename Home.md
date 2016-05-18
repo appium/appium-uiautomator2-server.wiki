@@ -8,5 +8,7 @@ This module is targeted to re implement [appium-android-bootstrap](https://githu
 
 Expected Working Environment: This module should support for android API Level >= 19, though we have a [issue](https://github.com/appium/appium-uiautomator2-driver/issues/22) to run on API Level 19.
 
+Index:
 
+[Project build structure](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Android-project-build-structure)
  
