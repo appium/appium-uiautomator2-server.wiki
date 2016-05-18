@@ -21,7 +21,9 @@ If the `automationName` is `uiautomator2` then appium redirects to appium-uiauto
 
 **UIAutomator2 Server Module:** Once Netty server session initiated by driver module, server continues to listen on device for requests and responds accordingly until DELETE SESSION gets invoked.
 
-Index:
+***
+
+Index for other sections:
 
 * [Project build structure](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Android-project-build-structure)
 * [Current Issues](https://github.com/sravanmedarapu/appium-uiautomator2-server/wiki/Existing-Issues)
