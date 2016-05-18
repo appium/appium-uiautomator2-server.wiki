@@ -2,7 +2,7 @@
 
 Currently we are publishing UIAutomator2 server and driver modules as [uiautomator2-server-test-1](https://www.npmjs.com/package/appium-uiautomator2-server-test-1) and [appium-uiautomator2-driver-test-1](https://www.npmjs.com/package/appium-uiautomator2-driver-test-1).
 
-We can publish the packages with more appropriate names(uiautomator2-server and uiautomator2-driver) once everything looks good to go.
+Later on we'll publish the packages with more appropriate names(appium-uiautomator2-server and appium-uiautomator2-driver) 
 
 ***
 
