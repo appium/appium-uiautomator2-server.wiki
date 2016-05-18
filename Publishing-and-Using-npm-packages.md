@@ -16,6 +16,7 @@ Later on we'll publish the packages with more appropriate names(appium-uiautomat
 
 ***
 **Post Install Actions (while installing npm modules):**
+
 refer [package.json](https://github.com/appium/appium-uiautomator2-server/blob/master/package.json#L7)
 ````
 "scripts": {
