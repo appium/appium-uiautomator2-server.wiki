@@ -1,6 +1,6 @@
 **Publishing:**
 
-Currently we are publishing UIAutomator2 server and driver modules as [uiautomator2-server-test-1](https://www.npmjs.com/package/appium-uiautomator2-server-test-1) and [appium-uiautomator2-driver-test-1](https://www.npmjs.com/package/appium-uiautomator2-driver-test-1).
+Currently we are publishing UIAutomator2 server and driver modules as [appium-uiautomator2-server-test-1](https://www.npmjs.com/package/appium-uiautomator2-server-test-1) and [appium-uiautomator2-driver-test-1](https://www.npmjs.com/package/appium-uiautomator2-driver-test-1).
 
 Later on we'll publish the packages with more appropriate names(appium-uiautomator2-server and appium-uiautomator2-driver) 
 
@@ -12,7 +12,7 @@ Later on we'll publish the packages with more appropriate names(appium-uiautomat
 
      Ex: **"appium-uiautomator2-driver-test-1": "^X.Y.Z"** where **X.Y.Z** represents version
 
-* uiautomator2-server-test-1 is acting as a dependency for appium-uiautomator2-driver-test-1 module so no need to specify UIAutomator2-server module in appium's depedency.
+* uiautomator2-server-test-1 is acting as a dependency for appium-uiautomator2-driver-test-1 module so no need to specify UIAutomator2-server module in appium's dependency.
 
 ***
 **Post Install Actions (while installing npm modules):**
