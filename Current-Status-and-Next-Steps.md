@@ -7,7 +7,8 @@ Following are the work in-progress and yet to implement handlers in V2 with resp
 *  TouchUp
 *  TouchDown 
 *  TouchEvent 
-*  TouchMove 
+*  TouchMove
+*  reimplementing xpath by referring [droiddriver](https://github.com/appium/droiddriver/)'s xpath implementation
 
 **Next Steps for UiAutomator2 Driver module:**
 
