@@ -17,9 +17,12 @@
     * [ ] Drag as part of `performTouch (/touch/perform )`
     * [ ] tap
     * [ ] click
+    * [ ]toggle_location_services
 
 * [ ] Need to add specs for handlers functionality
 
+
 ## E2E Testing
 * [ ] **client-driver-server** combination testing with uiautomator2. (MobileCapabilityType.AUTOMATION_NAME, "uiautomator2");
+
 
