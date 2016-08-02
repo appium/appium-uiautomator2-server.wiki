@@ -9,7 +9,7 @@
 * [x] TouchMove
 * [ ] Reimplementing xpath by referring [droiddriver](https://github.com/appium/droiddriver/)'s xpath implementation
 * [ ] Implement IdleStateHandler for netty server to stop the server up on no request received for a give time.
-* [ ] Implement accessibilityId strategy for findElement 
+* [x] Implement accessibilityId strategy for findElement 
 
 ## appium-uiautomator2-driver module:
 
