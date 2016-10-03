@@ -8,8 +8,8 @@ From Appium server it is requested by specifying the desired capability `automat
 
 
 ### Behavioral Changes with respect to existing appium driver(bootstrap):
-* As per the new implementation of google's UI Automator v2 when ever there is a change in the current UI view, always recommended to re finding the element(using findElement) instead of referring already created element object. 
-* Referring to existing element may either throw [StaleObjectException](https://developer.android.com/reference/android/support/test/uiautomator/StaleObjectException.html) or returns irrelevant element.
+* As per the new implementation of google's UI Automator v2 whenever there is a change in the current UI view, always recommended to re finding the element(using findElement) instead of referring already created element. 
+* Referring to existing element may either throws [StaleObjectException](https://developer.android.com/reference/android/support/test/uiautomator/StaleObjectException.html) or returns irrelevant element.
 
 
 
