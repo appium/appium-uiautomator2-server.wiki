@@ -2,11 +2,12 @@
 * Google's UI Automator v2 fixes most of the problems in UI Automator v1 like decoupling the upgrade process of the framework from the underlying Android OS.
 * The appium-uiautomator2-server module built on top google's UI Automator v2 API.
 
-Usage:
+### Usage:
 From Appium server it is requested by specifying the desired capability `automationName` as `uiautomator2` when starting a session.
 
-Behavioral Changes with respect to existing appium driver(bootstrap):
-As per the new implementation of UI Automator v2 when ever there is a change in the current UI view, always recommended to re finding the element(using findElement) instead of referring already created element object.
+
+### Behavioral Changes with respect to existing appium driver(bootstrap):
+As per the new implementation of google's UI Automator v2 when ever there is a change in the current UI view, always recommended to re finding the element(using findElement) instead of referring already created element object.
 
 
 
