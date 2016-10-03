@@ -5,4 +5,8 @@
 Usage:
 From Appium server it is requested by specifying the desired capability `automationName` as `uiautomator2` when starting a session.
 
+Behavioral Changes with respect to existing appium driver(bootstrap):
+As per the new implementation of UI Automator v2 when ever there is a change in the current UI view, always recommended to re finding the element(using findElement) instead of referring already created element object.
+
+
 
