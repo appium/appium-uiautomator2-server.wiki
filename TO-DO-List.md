@@ -7,7 +7,7 @@
 * [x] TouchDown 
 * [x] TouchEvent 
 * [x] TouchMove
-* [ ] Reimplementing xpath by referring [droiddriver](https://github.com/appium/droiddriver/)'s xpath implementation
+* [x] Reimplementing xpath by referring [droiddriver](https://github.com/appium/droiddriver/)'s xpath implementation
 * [x] Implement accessibilityId strategy for findElement 
 
 ## appium-uiautomator2-driver module:
@@ -16,9 +16,9 @@
     * [x] Drag as part of `performTouch (/touch/perform )`
     * [x] tap
     * [x] click
-    * [ ] toggle_location_services
+    * [x] toggle_location_services
 
-* [ ] Need to add specs for handlers functionality
+* [x] Need to add specs for handlers functionality
 
 
 ## E2E Testing
