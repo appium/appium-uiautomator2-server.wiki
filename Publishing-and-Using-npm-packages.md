@@ -15,14 +15,7 @@ Later on we'll publish the packages with more appropriate names(appium-uiautomat
 * uiautomator2-server-test-1 is acting as a dependency for appium-uiautomator2-driver-test-1 module so no need to specify UIAutomator2-server module in appium's dependency.
 
 ***
-**Post Install Actions (while installing npm modules):**
 
-refer [package.json](https://github.com/appium/appium-uiautomator2-server/blob/master/package.json#L7)
-````
-"scripts": {
-    "postinstall": "gradle clean assembleServerDebug assembleServerDebugAndroidTest && gulp copyServerApks"
-  }
-````
 
 * Android project will build while installing the npm modules 
 * In Windows OS, built apks will be copied from [windowsBuildDir](https://github.com/appium/appium-uiautomator2-server/blob/master/package.json#L6) parameter path to current repo. 
