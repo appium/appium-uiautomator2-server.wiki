@@ -8,11 +8,11 @@ Later on we'll publish the packages with more appropriate names(appium-uiautomat
 
 **Using:**
 
-* We just need to add appium-uiautomator2-driver-test-1 dependency in appium's [package.json](https://github.com/appium/appium/blob/master/package.json#L37) 
+* We just need to add appium-uiautomator2-driver dependency in appium's [package.json](https://github.com/appium/appium/blob/master/package.json#L37) 
 
-     Ex: **"appium-uiautomator2-driver-test-1": "^X.Y.Z"** where **X.Y.Z** represents version
+     Ex: **"appium-uiautomator2-driver": "^X.Y.Z"** where **X.Y.Z** represents version
 
-* uiautomator2-server-test-1 is acting as a dependency for appium-uiautomator2-driver-test-1 module so no need to specify UIAutomator2-server module in appium's dependency.
+* uiautomator2-server is acting as a dependency for appium-uiautomator2-driver module so no need to specify UIAutomator2-server module in appium's dependency.
 
 ***
 
