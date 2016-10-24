@@ -7,7 +7,7 @@ A netty server that runs on the device listening for commands and executes using
 This module is targeted to re implement [appium-android-bootstrap](https://github.com/appium/appium-android-bootstrap)'s bootstrap module using Google's [UIAutomator V2](https://developer.android.com/reference/android/support/test/uiautomator/package-summary.html) API.
 
 
-**Prerequisites:** This module should support for Android 5.0 to run on API Level 20.
+**Prerequisites:** This module should support from Android 5.0 (API Level 20) and above
 
 [[/images/uiautomator2_server_flow_diagram.PNG]]
 
