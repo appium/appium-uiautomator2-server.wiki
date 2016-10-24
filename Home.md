@@ -13,7 +13,7 @@ This module is targeted to re implement [appium-android-bootstrap](https://githu
 
 ### How It works ?
 
-When client request to create a new session, client passes desired capabilities to the appium node server. Based on the `automationName` property in the desired  capabilities, appium redirects to the corresponding driver module (by default appium passes to appium-android-driver on the absence of `automationName`)
+When client request to create a new AndroidDriver session, client passes desired capabilities to the appium node server. Based on the `automationName` property in the desired  capabilities, appium redirects to the corresponding driver module (by default appium passes to appium-android-driver on the absence of `automationName`)
 
 If the `automationName` is `uiautomator2` then appium redirects to appium-uiautomator2-driver to create the new session.
 
