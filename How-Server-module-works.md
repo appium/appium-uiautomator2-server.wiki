@@ -1,6 +1,6 @@
-* When client(test script) requests to create a new AndroidDriver instance with `automationName` as `UIAutomator2`, server modules apks will be installed in the corresponding Device/Emulator from [`appium-uiautomator2-driver`](https://github.com/appium/appium-uiautomator2-driver/blob/master/lib/uiautomator2.js#L25). 
+* When client(test script) requests to create a new AndroidDriver instance with `automationName` as `UIAutomator2`, server modules apks will be installed in the corresponding Device/Emulator by [`appium-uiautomator2-driver`](https://github.com/appium/appium-uiautomator2-driver/blob/master/lib/uiautomator2.js#L25). 
     1.  appium-uiautomator2-server-vx.x.x.APK responsible for executing handlers.
-    2.  appium-uiautomator2-server-debug-androidTest.apk contains a single [test](https://github.com/appium/appium-uiautomator2-server/blob/master/app/src/androidTestServer/java/io/appium/uiautomator2/server/test/AppiumUiAutomator2Server.java#L26) to start the server and listen.
+    2.  appium-uiautomator2-server-debug-androidTest.apk contains a single [test](https://github.com/appium/appium-uiautomator2-server/blob/master/app/src/androidTestServer/java/io/appium/uiautomator2/server/test/AppiumUiAutomator2Server.java#L26) to start the server.
 
 [[images/ui2-server_flow.png]]
 
