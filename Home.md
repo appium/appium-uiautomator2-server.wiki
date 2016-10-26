@@ -9,7 +9,7 @@ Google UIAutomator v2 fixes most of the problems in v1. The most important diffe
 
 **Usage:**
 
-From Appium server it is requested by specifying the desired capability automationName as uiautomator2 when starting a session.
+From Appium server it is requested by specifying the desired capability `automationName` as `uiautomator2` when starting a session.
 
 [[/images/uiautomator2_server_flow_diagram.PNG]]
 
