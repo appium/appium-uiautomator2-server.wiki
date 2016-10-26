@@ -33,6 +33,7 @@ If the `automationName` is `uiautomator2` then appium redirects to appium-uiauto
 ***
 
 Index for other sections:
+* [How appium-uiautomator2-server works?](https://github.com/appium/appium-uiautomator2-server/wiki/How-Server-module-works)
 * [appium-uiautomtor2-server vs appium-bootstrap-driver](https://github.com/appium/appium-uiautomator2-server/wiki/bootstrap-vs-appium-uiautomator2-server-module)
 * [Project build structure](https://github.com/appium/appium-uiautomator2-server/wiki/Android-project-build-structure)
 * [Current Issues](https://github.com/appium/appium-uiautomator2-server/wiki/Current-Issues)
