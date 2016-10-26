@@ -25,6 +25,10 @@ If the `automationName` is `uiautomator2` then appium redirects to appium-uiauto
 **UIAutomator2 Server Module:** Once Netty server session initiated by driver module, server continues to listen on device for requests and responds accordingly until DELETE SESSION gets invoked.
 
 
+
+### Behavioral Changes with respect to existing appium driver(bootstrap):
+* As per the new implementation of google's UI Automator v2 whenever there is a change in the current UI view, always recommended to re finding the element(using findElement) instead of referring already created element. 
+* Referring to existing element may either throws [StaleObjectException](https://developer.android.com/reference/android/support/test/uiautomator/StaleObjectException.html) or returns irrelevant element.
  
 ***
 
