@@ -4,10 +4,6 @@ appium-uiautomator2-server module is targeted to re implement [appium-android-bo
 
 Google UIAutomator v2 fixes most of the problems in v1. The most important difference is decoupling the upgrade process of the framework from the underlying Android OS.
 
-A netty server that runs on the device listening for commands and executes using Google's [UIAutomator V2](https://developer.android.com/reference/android/support/test/uiautomator/package-summary.html) API.
-
-
-
 
 **Prerequisites:** This module should support from Android 5.0 (API Level 20) and above
 
@@ -19,7 +15,7 @@ When client request to create a new AndroidDriver session, client passes desired
 
 If the `automationName` is `uiautomator2` then appium redirects to appium-uiautomator2-driver to create the new session.
 
-**UIAutomator2 Driver Module:** Creates the session , installs the uiautomtor2 server apks(from UIAutomator2 server module) on the device, starts the server(Netty) and initiates a Netty server session.
+**UIAutomator2 Driver Module:** Creates the session , installs the uiautomtor2 server apks(from UIAutomator2 server module) on the device, starts the server(Netty) and initiates a Netty server session. 
 
 **UIAutomator2 Server Module:** Once Netty server session initiated by driver module, server continues to listen on device for requests and responds accordingly until DELETE SESSION gets invoked.
 
