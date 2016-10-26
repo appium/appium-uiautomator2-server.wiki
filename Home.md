@@ -1,10 +1,12 @@
 ## Welcome to the appium-uiautomator2-server wiki!
 
+appium-uiautomator2-server module is targeted to re implement [appium-android-bootstrap](https://github.com/appium/appium-android-bootstrap)'s bootstrap module using Google's [UIAutomator V2](https://developer.android.com/reference/android/support/test/uiautomator/package-summary.html) API.
+
 Google UIAutomator v2 fixes most of the problems in v1. The most important difference is decoupling the upgrade process of the framework from the underlying Android OS.
 
 A netty server that runs on the device listening for commands and executes using Google's [UIAutomator V2](https://developer.android.com/reference/android/support/test/uiautomator/package-summary.html) API.
 
-This module is targeted to re implement [appium-android-bootstrap](https://github.com/appium/appium-android-bootstrap)'s bootstrap module using Google's [UIAutomator V2](https://developer.android.com/reference/android/support/test/uiautomator/package-summary.html) API.
+
 
 
 **Prerequisites:** This module should support from Android 5.0 (API Level 20) and above
