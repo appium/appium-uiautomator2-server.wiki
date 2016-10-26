@@ -4,6 +4,8 @@
 
 [[images/appium_ui2_server_flow.png]]
 
+[[images/ui2-server_flow.png]]
+
 * [`AppiumServlet`](https://github.com/appium/appium-uiautomator2-server/blob/master/app/src/main/java/io/appium/uiautomator2/server/AppiumServlet.java) is responsible for handling and responding to requests by redirecting request to corresponding handler.
 * [Handlers](https://github.com/appium/appium-uiautomator2-server/tree/master/app/src/main/java/io/appium/uiautomator2/handler) will request UIAutomator v2 to perform corresponding action and status of handler will be captured in [`AppiumResponse`](https://github.com/appium/appium-uiautomator2-server/blob/master/app/src/main/java/io/appium/uiautomator2/http/AppiumResponse.java).
 * Captured AppiumResponse will be returned to appium.
